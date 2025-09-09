@@ -5,10 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campeões</title>
-    
+
     <link rel="stylesheet" href="/CSS/nav.css">
     <link rel="stylesheet" href="/CSS/detalhes.css">
-    <link rel="stylesheet" href="/JS/detalhes.js">
 </head>
 
 <body>
@@ -19,19 +18,25 @@
                 <li><a href="/HTML/index.html">Início</a></li>
                 <li><a href="/HTML/info_itens.html">Itens</a></li>
                 <li><a href="/HTML/heros.html">Campeões</a></li>
-                <li><a href="#" class="login-btn">Login</a></li>
+                <li><a href="/HTML/login.html" class="login-btn" id="btnLogin">Login</a></li>
+                <li><span id="userName" style="display:none; font-weight:bold;"></span></li>
             </ul>
         </nav>
     </header>
-    <div class="card">
-        <img id="foto" src="" alt="Campeão">
-        <h2 id="nome"></h2>
-        <div class="funcao" id="funcao"></div>
-        <p id="descricao"></p>
-        <button onclick="voltar()">Voltar</button>
-    </div>
+        <main>
+            <div class="card">
+                <img id="foto" src="" alt="Campeão">
+                <h2 id="nome"></h2>
+                <p class="funcao" id="funcao"></p>
+                <p id="descricao"></p>
+                <button onclick="voltar()">Voltar</button>
+            </div>
+        </main>
+    </body>
+
 
     <script src="/JS/detalhes.js"></script>
+    <script src="/JS/autenticar.js"></script>
 </body>
 
 </html>
