@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #cfdff1;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+.campeao-card {
+  width: 120px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.campeao-card img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.campeao-card:hover img {
+  transform: scale(1.05);
+}
+
+.campeao-card p {
+  margin-top: 8px;
+  font-weight: bold;
+}

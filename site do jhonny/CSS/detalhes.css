@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #cfdff1;
+    margin: 0;
+    padding:0;
+    height: 100vh;
+}
+
+.card {
+    background: #9fdbe0;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 200px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin: 10px 0;
+}
+
+.funcao {
+    font-style: italic;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #333;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
